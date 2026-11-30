@@ -26,35 +26,33 @@ export default function App() {
               <img className="portrait" src="/portrait.jpg" alt="Usman Tahir" width="130" height="130" fetchPriority="high" />
             </figure>
             <div className="bio">
-              <p className="eyebrow">About me</p>
               <h1 id="hero-title">Hi, I’m Usman Tahir.</h1>
-              <p>I’m a computer science student at Cal Poly San Luis Obispo, graduating in May 2027. I enjoy learning, building things, and figuring out how technology can make a difference.</p>
+              <p>I’m a computer science student at Cal Poly San Luis Obispo, graduating in May 2027.</p>
               <p>My work spans computer vision, applied AI, and full-stack software. I’m currently a Tech Lead at CodeBox, building tools to analyze basketball movement and support player safety, and an Instructional Student Assistant helping students learn Python.</p>
-              <p>Outside of school and coding, I enjoy playing basketball, practicing yoga, staying active, and exploring nature. This is where I share what I’ve been working on and learning along the way.</p>
+              <p>Outside of school and coding, I enjoy playing basketball, practicing yoga, staying active, and exploring nature.</p>
               <div className="socials" aria-label="Connect and resume">
                 <a href={`mailto:${profile.email}`}>Email</a>
                 <a href={profile.github}>GitHub</a>
                 <a href={profile.linkedin}>LinkedIn</a>
                 <a href={profile.resume} download>Resume <span className="link-detail">(PDF)</span></a>
               </div>
-              <a className="work-cue" href="#projects">A few things I’ve been working on</a>
             </div>
           </section>
 
           <section className="section" id="projects" aria-labelledby="projects-title">
-            <SectionHeading eyebrow="Portfolio" title="Selected work" id="projects-title" description="Projects across computer vision, applied AI, and software engineering." />
+            <SectionHeading title="Projects" id="projects-title" />
             <div className="project-list">
               {projects.map((project) => <ProjectCard key={project.id} project={project} />)}
             </div>
           </section>
 
           <section className="section" id="experience" aria-labelledby="experience-title">
-            <SectionHeading eyebrow="Background" title="Experience" id="experience-title" description="Where I’ve learned, contributed, and collaborated." />
+            <SectionHeading title="Experience" id="experience-title" />
             <ExperienceList />
           </section>
 
           <section className="section" id="research" aria-labelledby="research-title">
-            <SectionHeading eyebrow="Research" title="Exploring applied AI" id="research-title" />
+            <SectionHeading title="Research" id="research-title" />
             <div className="research-box">
               <h3>Learning from EEG signals</h3>
               <p>During Cal Poly’s Summer Undergraduate Research Program, I explored EEG classification using scalograms, multimodal fusion, and a CNN-based Deep Q-Network. I automated preprocessing in Python and benchmarked models across 37 participants.</p>
@@ -62,7 +60,7 @@ export default function App() {
           </section>
 
           <section className="section" id="education" aria-labelledby="education-title">
-            <SectionHeading eyebrow="Learning" title="Education & skills" id="education-title" />
+            <SectionHeading title="Education & skills" id="education-title" />
             <div className="education-list">
               {education.map((entry) => (
                 <article className="education-entry" key={entry.school}>
@@ -79,9 +77,7 @@ export default function App() {
           </section>
 
           <section className="section contact" id="contact" aria-labelledby="contact-title">
-            <p className="eyebrow">Contact</p>
-            <h2 id="contact-title">Let’s connect.</h2>
-            <p>I’m always interested in meeting people who are building interesting things, exploring AI, or working on meaningful software.</p>
+            <h2 id="contact-title">Contact</h2>
             <a className="text-link" href={`mailto:${profile.email}`}>{profile.email}</a>
             <div className="socials contact-socials">
               <a href={profile.linkedin}>LinkedIn</a>

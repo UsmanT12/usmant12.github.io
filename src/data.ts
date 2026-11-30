@@ -44,7 +44,7 @@ export const projects: Project[] = [
     illustration: 'interview',
     links: [
       { label: 'Live site', href: 'https://ashy-ground-03df4860f.7.azurestaticapps.net/' },
-      { label: 'Source code', href: 'https://github.com/saslani01/interview-maxxing' },
+      { label: 'Github Repo', href: 'https://github.com/saslani01/interview-maxxing' },
     ],
   },
   {
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     illustration: 'stats',
     links: [
       { label: 'Live site', href: 'https://tracker-phi-murex.vercel.app/' },
-      { label: 'Source code', href: 'https://github.com/UsmanT12/tracker' },
+      { label: 'Github Repo', href: 'https://github.com/UsmanT12/tracker' },
     ],
   },
   {

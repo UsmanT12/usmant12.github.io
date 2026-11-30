@@ -33,7 +33,7 @@ main:focus { outline: none; }
 .skip-link { position: fixed; z-index: 10; top: 12px; left: 12px; transform: translateY(-200%); padding: 12px 18px; background: white; color: var(--blue); border: 1px solid var(--blue); }
 .skip-link:focus { transform: translateY(0); }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 27px; }
-.brand, .eyebrow, .kicker { font-family: ui-monospace, Menlo, Consolas, monospace; }
+.brand, .kicker { font-family: ui-monospace, Menlo, Consolas, monospace; }
 .brand { font-size: 1rem; font-weight: 700; letter-spacing: -.025em; white-space: nowrap; }
 .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; list-style: none; color: var(--muted); font-size: .875rem; }
 .intro { display: grid; grid-template-columns: minmax(0, 1fr) 130px; align-items: start; column-gap: 35px; padding: 45px 0 62px; }
@@ -45,13 +45,11 @@ h1 { font-size: 2.8125rem; font-weight: 650; letter-spacing: -.06em; line-height
 h2 { font-size: 1.9375rem; font-weight: 650; letter-spacing: -.045em; line-height: 1.15; margin: 5px 0 12px; }
 h3 { font-size: 1.1875rem; font-weight: 650; line-height: 1.3; letter-spacing: -.025em; margin: 0 0 8px; }
 p { color: var(--muted); font-size: 1rem; line-height: 1.72; margin: 0 0 15px; }
-.eyebrow, .kicker { font-size: .75rem; line-height: 1.55; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--blue); margin: 0; }
+.kicker { font-size: .75rem; line-height: 1.55; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--blue); margin: 0; }
 .socials { display: flex; flex-wrap: wrap; column-gap: 20px; row-gap: 14px; margin-top: 23px; font-size: .875rem; font-weight: 600; color: var(--blue); }
 .link-detail { font-weight: 400; }
-.work-cue { display: inline-block; font-size: .875rem; color: var(--muted); margin-top: 30px; }
 .section { padding: 54px 0; border-top: 1px solid var(--line); }
 .section-head { margin-bottom: 26px; }
-.section-description { font-size: 1rem; margin: 0; }
 .project { display: grid; grid-template-columns: minmax(0, 1fr) 110px; gap: 22px; align-items: center; border-bottom: 1px solid var(--line); padding: 25px 0; }
 .project:first-child { padding-top: 0; }
 .project:last-child { border-bottom: 0; padding-bottom: 0; }
@@ -124,7 +122,7 @@ p { color: var(--muted); font-size: 1rem; line-height: 1.72; margin: 0 0 15px; }
   :root { background: white; }
   .site { max-width: none; margin: 0; box-shadow: none; }
   .wrap { width: 100%; }
-  .site-header, .skip-link, .work-cue, .project-art { display: none; }
+  .site-header, .skip-link, .project-art { display: none; }
   .intro, .section { padding: 20px 0; }
   h1 { font-size: 2rem; }
   h2 { font-size: 1.5rem; }
