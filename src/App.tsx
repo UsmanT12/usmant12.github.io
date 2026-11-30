@@ -23,7 +23,7 @@ export default function App() {
         <main id="main-content" tabIndex={-1}>
           <section className="intro" id="about" aria-labelledby="hero-title">
             <figure className="portrait-wrap">
-              <img className="portrait" src="/IMG_1317.jpg" alt="Usman Tahir" width="1166" height="1303" fetchPriority="high" />
+              <img className="portrait" src="/portrait.jpg" alt="Usman Tahir" width="1166" height="1303" fetchPriority="high" />
             </figure>
             <div className="bio">
               <h1 id="hero-title">Hi, I’m Usman Tahir.</h1>
