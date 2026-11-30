@@ -39,7 +39,7 @@ npm run preview
 | `src/App.tsx` | Bio, page structure, and research overview |
 | `src/components/` | Reusable project, illustration, experience, and heading components |
 | `src/styles.css` | Desktop, mobile, reduced-motion, focus, and print styles |
-| `public/portrait.jpg` | Profile photo |
+| `public/portrait.jpg` | Profile photo, displayed with a square crop and space around the hair |
 | `public/resume/Usman_Tahir_FA26.pdf` | Downloadable resume |
 | `index.html` | Page title, description, and social metadata |
 | `scripts/prerender.mjs` | Static React rendering and legacy URL redirects |
