@@ -3,6 +3,8 @@ import ExperienceList from './components/ExperienceList';
 import ProjectCard from './components/ProjectCard';
 import SectionHeading from './components/SectionHeading';
 
+declare const __PORTRAIT_URL__: string;
+
 export default function App() {
   return (
     <div className="site">
@@ -23,7 +25,7 @@ export default function App() {
         <main id="main-content" tabIndex={-1}>
           <section className="intro" id="about" aria-labelledby="hero-title">
             <figure className="portrait-wrap">
-              <img className="portrait" src="/portrait.jpg" alt="Usman Tahir" width="1166" height="1303" fetchPriority="high" />
+              <img className="portrait" src={__PORTRAIT_URL__} alt="Usman Tahir" width="562" height="809" fetchPriority="high" />
             </figure>
             <div className="bio">
               <h1 id="hero-title">Hi, I’m Usman Tahir.</h1>

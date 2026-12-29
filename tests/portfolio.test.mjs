@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile, stat } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import test from 'node:test';
@@ -21,14 +22,22 @@ test('navigation, project links, and local files all have real destinations', as
     if (href.startsWith('#')) {
       assert.ok(ids.includes(href.slice(1)), `Unresolved anchor ${href}`);
     } else if (href.startsWith('/')) {
-      assert.ok((await stat(resolve('dist', href.slice(1)))).isFile(), `Missing file ${href}`);
+      const [path] = href.split('?');
+      assert.ok((await stat(resolve('dist', path.slice(1)))).isFile(), `Missing file ${href}`);
     } else {
       assert.ok(['https:', 'mailto:'].includes(new URL(href).protocol), `Unexpected link ${href}`);
     }
   }
   for (const [, src] of html.matchAll(/\bsrc="([^"]+)"/g)) {
-    assert.ok((await stat(resolve('dist', src.slice(1)))).isFile(), `Missing asset ${src}`);
+    const [path] = src.split('?');
+    assert.ok((await stat(resolve('dist', path.slice(1)))).isFile(), `Missing asset ${src}`);
   }
+});
+
+test('the portrait URL changes when the published image changes', async () => {
+  const portrait = await readFile('dist/portrait.jpg');
+  const version = createHash('sha256').update(portrait).digest('hex').slice(0, 12);
+  assert.ok(html.includes(`<img class="portrait" src="/portrait.jpg?v=${version}"`));
 });
 
 test('the current resume is shipped as a PDF and offered for download', async () => {
